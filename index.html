@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>LIAT DOUBLE LIVE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">◉</span>
+      <div>
+        <h1>LIAT <span>DOUBLE LIVE</span></h1>
+        <small>TIKTOK MULTI LIVE VIEWER</small>
+      </div>
+    </div>
+
+    <span class="status"><i></i> ONLINE</span>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <p class="eyebrow">MULTI STREAM EXPERIENCE</p>
+
+      <h2>
+        WATCH MORE.<br>
+        <span>MISS NOTHING.</span>
+      </h2>
+
+      <p class="subtitle">
+        Pantau beberapa TikTok LIVE dalam satu dashboard.
+      </p>
+    </section>
+
+    <section class="control-panel">
+
+      <label for="liveUrl">
+        MASUKKAN LINK TIKTOK LIVE
+      </label>
+
+      <div class="input-row">
+        <input
+          id="liveUrl"
+          type="url"
+          placeholder="https://www.tiktok.com/@username/live"
+        >
+
+        <button id="addLive" class="primary">
+          + ADD LIVE
+        </button>
+      </div>
+
+      <div class="toolbar">
+        <div>
+          <span class="muted">LAYOUT</span>
+
+          <div class="layout-buttons">
+            <button data-layout="2" class="layout-btn active">2</button>
+            <button data-layout="3" class="layout-btn">3</button>
+            <button data-layout="4" class="layout-btn">4</button>
+          </div>
+        </div>
+
+        <button id="clearAll" class="clear-btn">
+          CLEAR ALL
+        </button>
+      </div>
+
+      <p id="message" class="message" role="status"></p>
+
+    </section>
+
+    <section class="viewer-section">
+
+      <div class="section-heading">
+        <h3>LIVE SCREENS</h3>
+        <span id="liveCount">0 / 4 SCREENS</span>
+      </div>
+
+      <div id="liveGrid" class="live-grid layout-2"></div>
+
+    </section>
+
+    <footer>
+      <p>
+        LIAT DOUBLE LIVE <span>© 2026</span>
+      </p>
+
+      <small>
+        Independent viewer interface. Not affiliated with TikTok.
+      </small>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
